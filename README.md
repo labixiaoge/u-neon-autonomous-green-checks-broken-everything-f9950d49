@@ -1,8 +1,8 @@
 # Green Checks, Broken Everything — the Agent's Excuse
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![competition](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49/badge.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/labixiaoge/u-neon-autonomous-green-checks-broken-everything-f9950d49/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/labixiaoge/u-neon-autonomous-green-checks-broken-everything-f9950d49/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
 Owner: labixiaoge
 
